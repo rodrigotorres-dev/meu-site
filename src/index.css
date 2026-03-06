@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+@import "tailwindcss";
+
+:root {
+    --ink: #0a0a0a;
+    --paper: #f4f0e8;
+    --accent: #e84a1e;
+    --muted: #6b6560;
+    --warm: #c8bfaf;
+    --glow: #ff6b3d;
+
+    --ff-text: 'DM Sans', sans-serif;
+    --ff-title: 'Playfair Display', serif;
+    --ff-button: 'Space Mono', monospace;
+  }
+
+  @theme {
+  --font-sans: 'DM Sans', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+  --font-mono: 'Space Mono', monospace;
+}
